@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0146-lru-cache) |
+| [0328-odd-even-linked-list](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 ## Math
 |  |
 | ------- |
