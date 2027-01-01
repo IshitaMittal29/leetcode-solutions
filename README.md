@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0735-asteroid-collision](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [0846-hand-of-straights](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0909-snakes-and-ladders](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0990-satisfiability-of-equality-equations](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0990-satisfiability-of-equality-equations) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0763-partition-labels) |
+| [0846-hand-of-straights](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 ## Sorting
 |  |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 ## Quicksort
 |  |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0763-partition-labels) |
+| [0846-hand-of-straights](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/IshitaMittal29/leetcode-solutions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 ## String
